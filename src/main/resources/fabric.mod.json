@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "sevensins",
+  "version": "${version}",
+  "name": "Seven Sins Artifacts",
+  "description": "Семь разумных артефактов смертных грехов.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sevensins.SevenSinsMod"
+    ],
+    "client": [
+      "com.sevensins.SevenSinsClient"
+    ]
+  },
+  "mixins": [
+    "sevensins.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
